@@ -1,0 +1,15 @@
+# Build outputs (flat directory)
+/unstdlib.o
+/libunstdlib.a
+/libunstdlib.so
+/test_malloc
+/demo
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+
+# Core dumps
+/core
+/core.[0-9]*

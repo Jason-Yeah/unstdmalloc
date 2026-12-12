@@ -8,7 +8,7 @@ api:
 
 ```c
 void* Malloc(size_t size); 
-// 成功返回有效载荷地址，失败返回 -1
+// 成功返回有效载荷地址，失败返回 NULL
 
 void Free(void* allocp);
 ```
