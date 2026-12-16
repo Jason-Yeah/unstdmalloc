@@ -1,8 +1,15 @@
 # Build outputs (flat directory)
 /unstdlib.o
+/unstdlib_debug.o
+/test_malloc_debug
+/test_threads_debug
 /libunstdlib.a
 /libunstdlib.so
 /test_malloc
+/test_threads
+/test_bins
+/test_bins_debug
+/bench_malloc
 /demo
 
 # Editor temporary files
